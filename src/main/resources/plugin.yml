@@ -1,0 +1,7 @@
+name: DynamicMarket
+version: '${project.version}'
+main: cc.synkdev.dynamicmarket.DynamicMarket
+api-version: '1.13'
+softdepend: [SynkLibs]
+authors: [Synk]
+description: A Skyblock Bazaar-like player-ran market
